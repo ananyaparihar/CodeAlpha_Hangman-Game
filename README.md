@@ -41,11 +41,7 @@ Hangman-Game/
 │
 ├── .gitignore               # Excludes python cache files (__pycache__/)
 ├── README.md                # Project documentation (this file)
-├── hangman.py               # Game source code
-└── screenshots/             # Screenshots of gameplay for GitHub preview
-    ├── game_start.png       # Starting state of the game
-    ├── win.png              # Winning screen representation
-    └── lose.png             # Game over / gallows full stage screen
+└── hangman.py               # Game source code
 ```
 
 ## How to Run the Project
